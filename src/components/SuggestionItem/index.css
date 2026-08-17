@@ -1,0 +1,20 @@
+/* Write your CSS here */
+.list-type {
+  list-style-type: none;
+}
+
+.arrow-button {
+  height: 20px;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}

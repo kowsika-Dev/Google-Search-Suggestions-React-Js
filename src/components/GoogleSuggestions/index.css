@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.google-logo {
+  height: 100px;
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+.search-field-container {
+  display: flex;
+
+  border: 1px solid #bfbfbf;
+}
+
+.search-icon {
+  height: 20px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+}
